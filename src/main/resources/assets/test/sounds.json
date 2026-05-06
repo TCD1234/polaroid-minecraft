@@ -1,0 +1,8 @@
+{
+  "polaroid_flash": {
+    "subtitle": "sound.test.polaroid_flash",
+    "sounds": [
+      "test:polaroid_flash"
+    ]
+  }
+}
